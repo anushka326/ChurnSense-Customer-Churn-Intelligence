@@ -555,7 +555,7 @@ The following values are real outputs from the trained pipeline on the actual da
 
 ## 📄 License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. The standalone `LICENSE` file is currently absent; see [copyright and attribution](COPYRIGHT.md) for the scope of this notice.
 
 ---
 
@@ -569,6 +569,14 @@ Built as a portfolio ML + full-stack engineering project demonstrating:
 - React + TypeScript SaaS frontend architecture
 - Data engineering with pandas and scikit-learn
 - Production-quality error handling and caching
+
+---
+
+## Project attribution
+
+[![Maintainer](https://img.shields.io/badge/Maintainer-Anushka%20Pise-blue)](https://github.com/anushka326)
+
+Canonical repository: [anushka326/ChurnSense-Customer-Churn-Intelligence](https://github.com/anushka326/ChurnSense-Customer-Churn-Intelligence). See [copyright and attribution](COPYRIGHT.md) for ownership scope and contributor credits.
 
 ---
 
